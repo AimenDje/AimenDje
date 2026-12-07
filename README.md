@@ -5,7 +5,7 @@
 🤝 I’m currently seeking an internship in software development or cybersecurity<br>
 🌱 I’m studying Software Engineering at ÉTS (Montréal)<br>
 💬 Ask me about Java, JavaScript, OOP, web development, and cybersecurity<br>
-⚡ Fun fact: I’m a big fan of the soccer club USM Alger and I’m currently building a website for the team.
+⚡ Fun fact: I’m a big fan of the soccer club USM Alger, so I built a fan website for myself
 
 ## 🌐 Socials & Links
 
